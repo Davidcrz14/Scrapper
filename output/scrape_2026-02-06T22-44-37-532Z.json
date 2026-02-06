@@ -1,0 +1,100 @@
+[
+  {
+    "url": "https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110",
+    "status": "success",
+    "httpStatus": 200,
+    "scrapedAt": "2026-02-06T22:44:27.135Z",
+    "duration": 10394,
+    "fromCache": false,
+    "title": "Intro to Web Scraping: Build Your First Scraper in 5 Minutes | by Joe Osborne | Medium",
+    "textLength": 6786,
+    "headings": [
+      "Intro to Web Scraping: Build Your First Scraper in 5 Minutes",
+      "A quick guide to help you build a simple web scraper.",
+      "Step 1",
+      "Step 2",
+      "Step 3",
+      "Resources",
+      "Written by Joe Osborne",
+      "Responses (14)"
+    ],
+    "links": 41,
+    "images": 4,
+    "meta": {
+      "viewport": "width=device-width,minimum-scale=1,initial-scale=1,maximum-scale=1",
+      "theme-color": "#000000",
+      "twitter:app:name:iphone": "Medium",
+      "twitter:app:id:iphone": "828256236",
+      "al:ios:app_name": "Medium",
+      "al:ios:app_store_id": "828256236",
+      "al:android:package": "com.medium.reader",
+      "fb:app_id": "542599432471018",
+      "og:site_name": "Medium",
+      "apple-itunes-app": "app-id=828256236, app-argument=/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110, affiliate-data=pt=698524&ct=smart_app_banner&mt=8",
+      "og:type": "article",
+      "article:published_time": "2024-11-27T07:08:09.743Z",
+      "title": "Intro to Web Scraping: Build Your First Scraper in 5 Minutes | by Joe Osborne | Medium",
+      "og:title": "Intro to Web Scraping: Build Your First Scraper in 5 Minutes",
+      "al:android:url": "medium://p/1c36b5c4b110",
+      "al:ios:url": "medium://p/1c36b5c4b110",
+      "al:android:app_name": "Medium",
+      "description": "Intro to Web Scraping: Build Your First Scraper in 5 Minutes A quick guide to help you build a simple web scraper. Web scraping is my favorite area of coding. It’s both incredibly frustrating and …",
+      "og:description": "A quick guide to help you build a simple web scraper.",
+      "og:url": "https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110",
+      "al:web:url": "https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110",
+      "og:image": "https://miro.medium.com/v2/resize:fit:1200/1*NbFpfQMAPt92h86r9DmZrg.png",
+      "article:author": "https://medium.com/@joerosborne",
+      "author": "Joe Osborne",
+      "robots": "index,noarchive,follow,max-image-preview:large",
+      "referrer": "unsafe-url",
+      "twitter:title": "Intro to Web Scraping: Build Your First Scraper in 5 Minutes",
+      "twitter:site": "@Medium",
+      "twitter:app:url:iphone": "medium://p/1c36b5c4b110",
+      "twitter:description": "A quick guide to help you build a simple web scraper.",
+      "twitter:image:src": "https://miro.medium.com/v2/resize:fit:1200/1*NbFpfQMAPt92h86r9DmZrg.png",
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Reading time",
+      "twitter:data1": "5 min read"
+    },
+    "analysis": {
+      "summary": "Este es un tutorial para principiantes sobre web scraping que guía al lector a construir un scraper simple en 5 minutos usando Python o JavaScript. Cubre requisitos previos, instrucciones paso a paso (creación de archivos, solicitudes de red, parseo de HTML con librerías como BeautifulSoup o cheerio) y incluye ejemplos de código para extraer elementos de una página web.",
+      "sentiment": "positivo",
+      "keywords": [
+        "web scraping",
+        "Python",
+        "JavaScript",
+        "scraper",
+        "tutorial",
+        "example.com",
+        "BeautifulSoup",
+        "cheerio",
+        "GitHub",
+        "solicitud de red",
+        "parseo de HTML"
+      ],
+      "entities": [
+        {
+          "text": "Joe Osborne",
+          "type": "person"
+        },
+        {
+          "text": "Medium",
+          "type": "organization"
+        },
+        {
+          "text": "example.com",
+          "type": "website"
+        }
+      ],
+      "categories": [
+        "Tecnología",
+        "Programación",
+        "Web Scraping Tutorial"
+      ],
+      "language": "en",
+      "confidence": 0.85,
+      "provider": "z-ai",
+      "tokensUsed": 2742
+    }
+  }
+]

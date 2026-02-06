@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://example.com",
+    "status": "success",
+    "httpStatus": 200,
+    "scrapedAt": "2026-02-06T22:17:12.915Z",
+    "duration": 138,
+    "fromCache": false,
+    "title": "Example Domain",
+    "textLength": 129,
+    "headings": [
+      "Example Domain"
+    ],
+    "links": 1,
+    "images": 0,
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1"
+    }
+  }
+]

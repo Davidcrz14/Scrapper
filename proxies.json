@@ -1,0 +1,38 @@
+{
+  "proxies": [
+    {
+      "url": "http://proxy1.example.com:8080",
+      "protocol": "http",
+      "country": "US",
+      "weight": 10,
+      "auth": null
+    },
+    {
+      "url": "http://proxy2.example.com:3128",
+      "protocol": "http",
+      "country": "DE",
+      "weight": 8,
+      "auth": {
+        "username": "user",
+        "password": "pass"
+      }
+    },
+    {
+      "url": "socks5://proxy3.example.com:1080",
+      "protocol": "socks5",
+      "country": "JP",
+      "weight": 6,
+      "auth": null
+    }
+  ],
+  "providers": [
+    {
+      "name": "brightdata",
+      "enabled": false,
+      "endpoint": "http://brd.superproxy.io:22225",
+      "username": "",
+      "password": "",
+      "zone": "residential"
+    }
+  ]
+}

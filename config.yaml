@@ -1,0 +1,59 @@
+# ═══════════════════════════════════════════════════════
+# Smart Scraper - Configuración Principal
+# ═══════════════════════════════════════════════════════
+
+scraper:
+  concurrency: 5
+  timeout: 30000          # ms
+  maxRetries: 3
+  retryDelay: 1000        # ms
+  respectRobotsTxt: true
+  defaultUserAgent: "SmartScraper/1.0"
+
+proxy:
+  strategy: "round-robin"   # round-robin | random | weighted
+  validateOnStart: true
+  healthCheckInterval: 300  # segundos
+  blacklistDuration: 600    # segundos tras fallo
+  minPoolSize: 2
+  protocols:
+    - http
+    - https
+    - socks5
+
+cache:
+  backend: "disk"           # disk | memory | redis
+  ttl: 86400                # 24h en segundos
+  maxSize: 1000             # máximo entradas en memoria
+  dir: ".cache"
+  dbPath: ".cache/scraper.db"
+
+llm:
+  defaultProvider: "z-ai"
+  temperature: 0.7
+  maxTokens: 4096
+  rateLimit: 10             # requests/min
+  retryOnFail: true
+  fallbackToRegex: true
+  providers:
+    z-ai:
+      name: "Z.AI"
+      baseUrl: "${Z_AI_BASE_URL}"
+      model: "${Z_AI_MODEL}"
+    openai:
+      name: "OpenAI"
+      baseUrl: "${OPENAI_BASE_URL}"
+      model: "${OPENAI_MODEL}"
+
+storage:
+  defaultFormat: "json"
+  outputDir: "output"
+  formats:
+    - json
+    - csv
+
+logging:
+  level: "info"
+  dir: "logs"
+  maxFiles: 10
+  maxSize: "10m"

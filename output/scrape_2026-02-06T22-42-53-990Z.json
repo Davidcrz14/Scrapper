@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110",
+    "status": "success",
+    "httpStatus": 403,
+    "scrapedAt": "2026-02-06T22:42:53.739Z",
+    "duration": 248,
+    "fromCache": false,
+    "title": "Just a moment...",
+    "textLength": 0,
+    "headings": [],
+    "links": 0,
+    "images": 0,
+    "meta": {
+      "robots": "noindex,nofollow",
+      "viewport": "width=device-width,initial-scale=1"
+    }
+  }
+]

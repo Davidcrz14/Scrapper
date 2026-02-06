@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110",
+    "status": "error",
+    "scrapedAt": "2026-02-06T22:39:05.118Z",
+    "duration": 8179,
+    "fromCache": false,
+    "error": "HTTP 403 para https://medium.com/@joerosborne/intro-to-web-scraping-build-your-first-scraper-in-5-minutes-1c36b5c4b110"
+  }
+]
